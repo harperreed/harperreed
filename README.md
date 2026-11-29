@@ -23,13 +23,13 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [2389-research/workers-bounded](https://github.com/2389-research/workers-bounded) - Bounded-memory primitives for Cloudflare Workers: readCap...
+* [2389-research/crewboard](https://github.com/2389-research/crewboard) - Cross-session, cross-machine agent coordination: claim-as...
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
+* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
+* [2389-research/workers-bounded](https://github.com/2389-research/workers-bounded) - Bounded-memory primitives for Cloudflare Workers: readCap...
 * [2389-research/barnstormer](https://github.com/2389-research/barnstormer) - Collaborative specification builder with AI agents, event... 📦
 * [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐339
 * [2389-research/crash-drill](https://github.com/2389-research/crash-drill) - Prove your local-first pipeline survives SIGKILL: a templ...
-* [2389-research/crewboard](https://github.com/2389-research/crewboard) - Cross-session, cross-machine agent coordination: claim-as...
-* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐108
 * [2389-research/logref](https://github.com/2389-research/logref) - Ref: name private things in logs only when the caller may...
 * [harperreed/earph](https://github.com/harperreed/earph)
@@ -153,13 +153,13 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🔗 [MIT Professor Says After a Few Drinks, Anthropic Employees Start Talking About Overthrowing the Government and Taking Over the World](https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government)
+* 🔗 [What We Got Wrong About Comas](https://www.theatlantic.com/science/2026/11/coma-consciousness/689574/?utm_source=feed)
 * 🔗 [1Password breach](https://1password.com/blog/update-on-nov-2026-security-incident)
 * 🎵 [Illa, Mother of Death - Feminazgul](https://open.spotify.com/track/2OliyP2Z3XQL27eI8dbQE5)
-* 🔗 [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/)
 * 🎵 [Someone Saved My Life Tonight - Elton John](https://open.spotify.com/track/0bLOiofyBB62YU2cNnONJG)
 * 🎵 [Your Song - Elton John](https://open.spotify.com/track/38zsOOcu31XbbYj9BIPUF1)
 * 📚 [D: Heavy Water (Bomb Light #2) by Neal Stephenson](https://www.amazon.com/dp/B0GG5L3SZ7?tag=harperrules0d-20)
-* 🔗 [Now Playing: 6 sensational songs lighting up our test rooms this month](https://www.whathifi.com/streaming-entertainment/music-streaming/now-playing-6-sensational-songs-lighting-up-our-test-rooms-this-month)
 * 📚 [Virtual Light (Bridge, #1) by William Gibson](https://www.amazon.com/dp/B009Y4I3J8?tag=harperrules0d-20)
 * 📚 [Sky Full of Elephants by Cebo Campbell](https://www.amazon.com/dp/B0CV2CYWML?tag=harperrules0d-20)
 * 📝 [Note #747](https://harper.blog/notes/2026-10-03_da9f87a8e5b5_reed-boys-on-a-podcast/)
