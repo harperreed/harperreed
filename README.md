@@ -23,10 +23,10 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [2389-research/orrery](https://github.com/2389-research/orrery) - Knowledge graph pipeline that classifies documents and im... 📦 ⭐14
-* [2389-research/barnstormer](https://github.com/2389-research/barnstormer) - Collaborative specification builder with AI agents, event... 📦 ⭐1
 * [2389-research/herald](https://github.com/2389-research/herald) - Herald: the cross-harness agent-coordination CLI. Shared ...
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
+* [2389-research/orrery](https://github.com/2389-research/orrery) - Knowledge graph pipeline that classifies documents and im... 📦 ⭐14
+* [2389-research/barnstormer](https://github.com/2389-research/barnstormer) - Collaborative specification builder with AI agents, event... 📦 ⭐1
 * [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐339
 * [2389-research/MermaidKit](https://github.com/2389-research/MermaidKit) - Native Mermaid diagrams in Swift — all 30 types, on Apple... 📦 ⭐18
@@ -214,5 +214,5 @@ Stars, forks, releases, and language breakdowns sample 20 recently updated publi
 - 😄 Pronouns: he/him or they/them
 - 📍 Locale: Chicago
 <!-- age starts -->
-- 👨Age: 48.7 years old
+- 👨Age: 48.8 years old
 <!-- age ends --> · he/him · Inspired by [@simonw](https://twitter.com/simonw)'s [self-updating README](https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/)</sub>
