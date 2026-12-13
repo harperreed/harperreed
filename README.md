@@ -23,12 +23,12 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
+* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
-* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐342
+* [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
+* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐343
 * [2389-research/camera-sensors](https://github.com/2389-research/camera-sensors) - Home Assistant binary sensors from RTSP cameras, judged b...
 * [2389-research/git-repo-prep](https://github.com/2389-research/git-repo-prep) - Prepare codebases for public/open-source release and audi... ⭐2
-* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/orrery](https://github.com/2389-research/orrery) - Knowledge graph pipeline that classifies documents and im... 📦 ⭐15
 * [2389-research/herald](https://github.com/2389-research/herald) - Herald: the cross-harness agent-coordination CLI. Shared ...
 * [2389-research/smasher](https://github.com/2389-research/smasher) - Rust workflow engine that runs AI pipelines from DOT grap... 📦 ⭐6
@@ -42,7 +42,7 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 * [2389-research/crash-drill](https://github.com/2389-research/crash-drill) - Prove your local-first pipeline survives SIGKILL: a templ...
 * [2389-research/logref](https://github.com/2389-research/logref) - Ref: name private things in logs only when the caller may...
 * [harperreed/earph](https://github.com/harperreed/earph)
-* [2389-research/mcp-socialmedia](https://github.com/2389-research/mcp-socialmedia) - MCP server that lets AI agents read and create posts, rep... 📦 ⭐15
+* [2389-research/mcp-socialmedia](https://github.com/2389-research/mcp-socialmedia) - MCP server that lets AI agents read and create posts, rep... 📦 ⭐16
 * [2389-research/noseyposey](https://github.com/2389-research/noseyposey) - Relays MQTT voice transcripts into Slack, grouping replie...
 * [2389-research/artifact-host-skill](https://github.com/2389-research/artifact-host-skill) - Agent Skill: share work with people through an artifact-h... ⭐2
 * [2389-research/implicit-state-machine-finder](https://github.com/2389-research/implicit-state-machine-finder) - An agent skill that finds implicit state machines in a co... ⭐1
@@ -153,12 +153,12 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🎵 [Les Fleurs - Minnie Riperton](https://open.spotify.com/track/4XCGfHpGVq8xw800o5cwWs)
 * 🔗 [The Field Notes Daybook Is a Pocket Planner That Never Wastes a Page](https://mossandfog.com/field-notes-daybook-pocket-planner/)
 * 🔗 [SL-1210MKX TURNTABLE FROM TECHNICS](https://theaudiophileman.com/sl-1210mkx-turntable-from-technics/)
 * 🎵 [Run the Road - Santigold](https://open.spotify.com/track/43kUtI55YuzmKZ6BBQLd4F)
 * 🔗 [MIT Professor Says After a Few Drinks, Anthropic Employees Start Talking About Overthrowing the Government and Taking Over the World](https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government)
 * 🎵 [Illa, Mother of Death - Feminazgul](https://open.spotify.com/track/2OliyP2Z3XQL27eI8dbQE5)
-* 🎵 [Someone Saved My Life Tonight - Elton John](https://open.spotify.com/track/0bLOiofyBB62YU2cNnONJG)
 * 📚 [D: Heavy Water (Bomb Light #2) by Neal Stephenson](https://www.amazon.com/dp/B0GG5L3SZ7?tag=harperrules0d-20)
 * 📚 [Virtual Light (Bridge, #1) by William Gibson](https://www.amazon.com/dp/B009Y4I3J8?tag=harperrules0d-20)
 * 📚 [Sky Full of Elephants by Cebo Campbell](https://www.amazon.com/dp/B0CV2CYWML?tag=harperrules0d-20)
