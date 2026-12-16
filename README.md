@@ -23,20 +23,20 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
+* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
+* [2389-research/MermaidKit](https://github.com/2389-research/MermaidKit) - Native Mermaid diagrams in Swift — all 30 types, on Apple... 📦 ⭐18
+* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
+* [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
 * [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
 * [harperreed/earph](https://github.com/harperreed/earph)
-* [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐1
-* [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
-* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
-* [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
-* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
+* [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐2
+* [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐112
 * [2389-research/camera-sensors](https://github.com/2389-research/camera-sensors) - Home Assistant binary sensors from RTSP cameras, judged b...
 * [2389-research/git-repo-prep](https://github.com/2389-research/git-repo-prep) - Prepare codebases for public/open-source release and audi... ⭐2
 * [2389-research/orrery](https://github.com/2389-research/orrery) - Knowledge graph pipeline that classifies documents and im... 📦 ⭐15
-* [2389-research/herald](https://github.com/2389-research/herald) - Herald: the cross-harness agent-coordination CLI. Shared ...
+* [2389-research/herald](https://github.com/2389-research/herald) - Herald: the cross-harness agent-coordination CLI. Shared ... ⭐1
 * [2389-research/smasher](https://github.com/2389-research/smasher) - Rust workflow engine that runs AI pipelines from DOT grap... 📦 ⭐6
 * [2389-research/barnstormer](https://github.com/2389-research/barnstormer) - Collaborative specification builder with AI agents, event... 📦 ⭐1
-* [2389-research/MermaidKit](https://github.com/2389-research/MermaidKit) - Native Mermaid diagrams in Swift — all 30 types, on Apple... 📦 ⭐18
 * [harperreed/esp-analog-streamer](https://github.com/harperreed/esp-analog-streamer)
 * [harperreed/fip-metadata-server](https://github.com/harperreed/fip-metadata-server) - A simple URL for fetching, caching, and displaying fip me... ⭐2
 * [2389-research/crewboard](https://github.com/2389-research/crewboard) - Cross-session, cross-machine agent coordination: claim-as...
@@ -153,12 +153,12 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
 * 🎵 [Les Fleurs - Minnie Riperton](https://open.spotify.com/track/4XCGfHpGVq8xw800o5cwWs)
 * 🔗 [The Field Notes Daybook Is a Pocket Planner That Never Wastes a Page](https://mossandfog.com/field-notes-daybook-pocket-planner/)
 * 🔗 [SL-1210MKX TURNTABLE FROM TECHNICS](https://theaudiophileman.com/sl-1210mkx-turntable-from-technics/)
 * 🎵 [Run the Road - Santigold](https://open.spotify.com/track/43kUtI55YuzmKZ6BBQLd4F)
 * 🔗 [MIT Professor Says After a Few Drinks, Anthropic Employees Start Talking About Overthrowing the Government and Taking Over the World](https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government)
-* 🎵 [Illa, Mother of Death - Feminazgul](https://open.spotify.com/track/2OliyP2Z3XQL27eI8dbQE5)
 * 📚 [D: Heavy Water (Bomb Light #2) by Neal Stephenson](https://www.amazon.com/dp/B0GG5L3SZ7?tag=harperrules0d-20)
 * 📚 [Virtual Light (Bridge, #1) by William Gibson](https://www.amazon.com/dp/B009Y4I3J8?tag=harperrules0d-20)
 * 📚 [Sky Full of Elephants by Cebo Campbell](https://www.amazon.com/dp/B0CV2CYWML?tag=harperrules0d-20)
