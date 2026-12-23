@@ -23,10 +23,10 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
-* [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐2
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
 * [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
+* [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
+* [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐2
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
 * [2389-research/agent-md-audit](https://github.com/2389-research/agent-md-audit) - A skill that makes coding agents test a rule in AGENTS.md...
 * [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
@@ -153,10 +153,10 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🔗 [AI guardrails, please](https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl)
+* 🔗 [Matt Haughey, ex-postman](https://a.wholelottanothing.org/everything-that-isnt-great-about-the-post-office/)
 * 📝 [Note #748](https://harper.blog/notes/2026-12-20_778c3a9ff252_happy-holidays/)
 * 🔗 [Congress Bans Cheap Chinese EVs To Protect Dominant Auto Giants From Pesky Competition](https://www.techdirt.com/2026/12/18/congress-bans-cheap-chinese-evs-to-protect-dominant-auto-giants-from-pesky-competition/)
-* 🔗 [What in the World?](https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/)
-* 🔗 [Is America's global dominance coming to an end?](https://www.gzeromedia.com/video/ian-explains/is-americas-global-dominance-coming-to-an-end)
 * 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
 * 🎵 [Les Fleurs - Minnie Riperton](https://open.spotify.com/track/4XCGfHpGVq8xw800o5cwWs)
 * 🎵 [Run the Road - Santigold](https://open.spotify.com/track/43kUtI55YuzmKZ6BBQLd4F)
