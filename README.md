@@ -25,8 +25,8 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 <!-- projects starts -->
 * [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
-* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
 * [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
+* [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
 * [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐2
 * [2389-research/agent-md-audit](https://github.com/2389-research/agent-md-audit) - A skill that makes coding agents test a rule in AGENTS.md...
@@ -153,11 +153,11 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🔗 [Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser](https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price)
 * 🎵 [Because the Night - Patti Smith](https://open.spotify.com/track/77XlfkvXtMwppbEU5sku97)
 * 🔗 [AI guardrails, please](https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl)
 * 🔗 [Matt Haughey, ex-postman](https://a.wholelottanothing.org/everything-that-isnt-great-about-the-post-office/)
 * 📝 [Note #748](https://harper.blog/notes/2026-12-20_778c3a9ff252_happy-holidays/)
-* 🔗 [Congress Bans Cheap Chinese EVs To Protect Dominant Auto Giants From Pesky Competition](https://www.techdirt.com/2026/12/18/congress-bans-cheap-chinese-evs-to-protect-dominant-auto-giants-from-pesky-competition/)
 * 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
 * 🎵 [Les Fleurs - Minnie Riperton](https://open.spotify.com/track/4XCGfHpGVq8xw800o5cwWs)
 * 📚 [D: Heavy Water (Bomb Light #2) by Neal Stephenson](https://www.amazon.com/dp/B0GG5L3SZ7?tag=harperrules0d-20)
