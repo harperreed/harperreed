@@ -23,8 +23,8 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
+* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
 * [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
@@ -153,10 +153,10 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🔗 [Somewhere, It’s Snowing](https://mossandfog.com/somewhere-its-snowing/)
 * 🔗 [Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser](https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price)
+* 🔗 [Wham! Make UK Chart History With a Third Christmas No. 1 for “Last Christmas”](https://hypebeast.com/2026/12/wham-last-christmas-third-uk-christmas-number-one-record)
 * 🎵 [Because the Night - Patti Smith](https://open.spotify.com/track/77XlfkvXtMwppbEU5sku97)
-* 🔗 [AI guardrails, please](https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl)
-* 🔗 [Matt Haughey, ex-postman](https://a.wholelottanothing.org/everything-that-isnt-great-about-the-post-office/)
 * 📝 [Note #748](https://harper.blog/notes/2026-12-20_778c3a9ff252_happy-holidays/)
 * 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
 * 🎵 [Les Fleurs - Minnie Riperton](https://open.spotify.com/track/4XCGfHpGVq8xw800o5cwWs)
