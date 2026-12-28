@@ -23,8 +23,10 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
-* [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
 * [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
+* [harperreed/earph](https://github.com/harperreed/earph)
+* [harperreed/linecast](https://github.com/harperreed/linecast)
+* [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
 * [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
 * [harperreed/dotfiles](https://github.com/harperreed/dotfiles) - Dotfiles. Managed by YADM ⭐344
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
@@ -32,14 +34,12 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 * [2389-research/agent-md-audit](https://github.com/2389-research/agent-md-audit) - A skill that makes coding agents test a rule in AGENTS.md...
 * [harperreed/houseagent](https://github.com/harperreed/houseagent) - AI smart home assistant using MQTT and GPT to generate pl... ⭐4
 * [2389-research/MermaidKit](https://github.com/2389-research/MermaidKit) - Native Mermaid diagrams in Swift — all 30 types, on Apple... 📦 ⭐18
-* [harperreed/earph](https://github.com/harperreed/earph)
 * [2389-research/camera-sensors](https://github.com/2389-research/camera-sensors) - Home Assistant binary sensors from RTSP cameras, judged b...
 * [2389-research/git-repo-prep](https://github.com/2389-research/git-repo-prep) - Prepare codebases for public/open-source release and audi... ⭐2
 * [2389-research/orrery](https://github.com/2389-research/orrery) - Knowledge graph pipeline that classifies documents and im... 📦 ⭐15
 * [2389-research/herald](https://github.com/2389-research/herald) - Herald: the cross-harness agent-coordination CLI. Shared ... ⭐1
 * [2389-research/smasher](https://github.com/2389-research/smasher) - Rust workflow engine that runs AI pipelines from DOT grap... 📦 ⭐6
 * [2389-research/barnstormer](https://github.com/2389-research/barnstormer) - Collaborative specification builder with AI agents, event... 📦 ⭐1
-* [harperreed/linecast](https://github.com/harperreed/linecast)
 * [harperreed/fip-metadata-server](https://github.com/harperreed/fip-metadata-server) - A simple URL for fetching, caching, and displaying fip me... ⭐2
 * [2389-research/crewboard](https://github.com/2389-research/crewboard) - Cross-session, cross-machine agent coordination: claim-as...
 * [2389-research/workers-bounded](https://github.com/2389-research/workers-bounded) - Bounded-memory primitives for Cloudflare Workers: readCap...
@@ -153,9 +153,9 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 🔗 [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
 * 🔗 [Somewhere, It’s Snowing](https://mossandfog.com/somewhere-its-snowing/)
 * 🔗 [Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser](https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price)
-* 🔗 [Wham! Make UK Chart History With a Third Christmas No. 1 for “Last Christmas”](https://hypebeast.com/2026/12/wham-last-christmas-third-uk-christmas-number-one-record)
 * 🎵 [Because the Night - Patti Smith](https://open.spotify.com/track/77XlfkvXtMwppbEU5sku97)
 * 📝 [Note #748](https://harper.blog/notes/2026-12-20_778c3a9ff252_happy-holidays/)
 * 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
