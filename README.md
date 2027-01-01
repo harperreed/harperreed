@@ -23,11 +23,11 @@ Hacker. Photographer. Prankster. Building software that does interesting things.
 > *📦 = has releases · sorted by last commit*
 
 <!-- projects starts -->
+* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
 * [2389-research/tracker](https://github.com/2389-research/tracker) - Pipeline engine for multi-agent LLM workflows, with Dippi... 📦 ⭐24
+* [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
 * [2389-research/.github](https://github.com/2389-research/.github) - GitHub organization profile generator with recent reposit...
 * [2389-research/claude-plugins](https://github.com/2389-research/claude-plugins) - 28 plugins and MCP servers for Claude Code — TDD, multi-a... ⭐111
-* [harperreed/harper.blog](https://github.com/harperreed/harper.blog) - Hugo-powered personal blog with custom theme, deployed on... ⭐4
-* [harperreed/yuga-party](https://github.com/harperreed/yuga-party)
 * [2389-research/2389-agent-rust](https://github.com/2389-research/2389-agent-rust) - Production-ready implementation of the 2389 Agent Protoco... 📦 ⭐2
 * [harperreed/earph](https://github.com/harperreed/earph)
 * [harperreed/linecast](https://github.com/harperreed/linecast)
@@ -153,16 +153,16 @@ As many people have said “it is going to get worse before it gets better.” L
 ### 📻 Activity
 
 <!-- activity starts -->
+* 📚 [The Rise of Endymion by Dan Simmons](https://www.amazon.com/dp/B004G60EKK?tag=harperrules0d-20)
 * 🎵 [Scar - Melt-Banana](https://open.spotify.com/track/2bsWN2M7iUeDZQMotGFu2S)
+* 📚 [Endymion by Dan Simmons](https://www.amazon.com/dp/B004G606I0?tag=harperrules0d-20)
 * 🔗 [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+* 📚 [The Fall of Hyperion by Dan Simmons](https://www.amazon.com/dp/B004G60FWM?tag=harperrules0d-20)
 * 🔗 [Somewhere, It’s Snowing](https://mossandfog.com/somewhere-its-snowing/)
 * 🔗 [Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser](https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price)
 * 🎵 [Because the Night - Patti Smith](https://open.spotify.com/track/77XlfkvXtMwppbEU5sku97)
 * 📝 [Note #748](https://harper.blog/notes/2026-12-20_778c3a9ff252_happy-holidays/)
 * 🎵 [Bourgeois jouissent - Felhur x Andro](https://open.spotify.com/track/5FXxtxEfo9NYsHZUFrHTKq)
-* 📚 [D: Heavy Water (Bomb Light #2) by Neal Stephenson](https://www.amazon.com/dp/B0GG5L3SZ7?tag=harperrules0d-20)
-* 📚 [Virtual Light (Bridge, #1) by William Gibson](https://www.amazon.com/dp/B009Y4I3J8?tag=harperrules0d-20)
-* 📚 [Sky Full of Elephants by Cebo Campbell](https://www.amazon.com/dp/B0CV2CYWML?tag=harperrules0d-20)
 * 📝 [Note #747](https://harper.blog/notes/2026-10-03_da9f87a8e5b5_reed-boys-on-a-podcast/)
 * 📝 [Note #746](https://harper.blog/notes/2026-10-03_e14303d6d075_christoph-and-tom-quick-sf-tri/)
 <!-- activity ends -->
